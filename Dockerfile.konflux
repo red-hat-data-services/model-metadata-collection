@@ -1,6 +1,6 @@
 # Simplified Dockerfile for model metadata collection
 # Since models-catalog.yaml is now checked in by CI/CD, we only need to copy the files
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:8a842ac769de709143e4edeace516f2008dfdc431b64670ad3353fa323b44736
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:796ebd120739af6983ec875b236db0d7cd6ef77a1a45c3bfe587e62a5d65da78
 
 # Create directory for mounting by other applications
 RUN mkdir -p /app/data
