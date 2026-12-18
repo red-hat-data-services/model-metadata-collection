@@ -1,7 +1,7 @@
 # Simplified Dockerfile for model metadata collection
 # Since models-catalog.yaml is now checked in by CI/CD, we only need to copy the files
 # UBI 10 — RHEL 10 ships PQC-capable crypto by default, so the ubi9 *-pqc variant is no longer needed.
-FROM registry.access.redhat.com/ubi10/ubi-minimal:10.3@sha256:5d4c239582d5bb9e080ccc7f766330852edd66c3dc43dcb0f7c1d4ab39055b51
+FROM registry.access.redhat.com/ubi10/ubi-minimal:10.3@sha256:e4afdd8e55559329964e4935c83bfe0dafe65dd3ece550c4e5f531127b6c31ae
 
 # Create directory for mounting by other applications
 RUN mkdir -p /app/data
