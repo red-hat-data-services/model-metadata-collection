@@ -1,6 +1,7 @@
 # Simplified Dockerfile for model metadata collection
 # Since models-catalog.yaml is now checked in by CI/CD, we only need to copy the files
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:997d9371fcf2630a422e1ea906025ef2fa1dda2a7b8b359482ca2af72f6b4005
+# UBI 10 — RHEL 10 ships PQC-capable crypto by default, so the ubi9 *-pqc variant is no longer needed.
+FROM registry.access.redhat.com/ubi10/ubi-minimal:10.3@sha256:e4afdd8e55559329964e4935c83bfe0dafe65dd3ece550c4e5f531127b6c31ae
 
 # Create directory for mounting by other applications
 RUN mkdir -p /app/data
@@ -31,7 +32,7 @@ CMD ["sleep", "infinity"]
 # Labels for image metadata
 LABEL \
     com.redhat.component="odh-model-metadata-collection" \
-    name="managed-open-data-hub/odh-model-metadata-collection-rhel9" \
+    name="managed-open-data-hub/odh-model-metadata-collection-rhel10" \
     description="Container that provides a catalog of Red Hat AI models and mcp servers." \
     summary="model-metadata-collection" \
     maintainer="['managed-open-data-hub@redhat.com']" \
